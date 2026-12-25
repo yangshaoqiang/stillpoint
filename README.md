@@ -2,6 +2,9 @@
 
 **Find places by how they feel.**
 
+- **Live app:** https://stillpoint.amplify.app
+- **Demo video (99 seconds):** https://youtu.be/XW4v_RxBCv8
+
 Stillpoint is a quiet map for people who recharge in quiet. Instead of ranking
 cafés, libraries and corners only by distance or stars, it ranks them by calm:
 how quiet, how softly lit, how uncrowded, how welcome you are to stay, and how
@@ -9,7 +12,11 @@ well you can work there. Tell it what today needs — deep focus, recovery, slow
 reading, or a soft conversation — and how much stimulation you can take, and
 the list re-sorts around you.
 
-Built for the AWS Amplify Your Ideas hackathon (Daily Life Enhancement).
+Built for the AWS Amplify Your Ideas hackathon (Daily Life Enhancement) and
+deployed on AWS Amplify's free tier. The official AWS Amplify skill from the
+AWS Agent Toolkit was installed and used to review the `amplify.yml` build
+configuration before submission; the configuration needed no changes and the
+local production build passed.
 
 ## Features
 
@@ -37,18 +44,16 @@ npm run preview # preview the production build
 
 ## Deploy to AWS Amplify (free tier)
 
-1. Push this folder to a public GitHub repository.
-2. In the AWS Amplify console, choose **Host web app** and connect the repo.
-3. Amplify auto-detects Vite; `amplify.yml` in this repo pins the build:
-   `npm ci`, `npm run build`, publish `dist/`.
-4. Deploy. Keep the public URL live during judging.
+This repository is connected to AWS Amplify; `amplify.yml` pins the build:
+`npm ci`, `npm run build`, publish `dist/`. The live deployment is at
+https://stillpoint.amplify.app.
 
 ## Status / next steps
 
-- The Amplify skill proof and Amplify Data backend (community places and
-  saved maps stored server-side) are a later step, pending the project
-  owner's AWS account registration. Until then, user data lives in
-  `localStorage` on the visitor's device.
+- Live and publicly reachable on AWS Amplify.
+- User data (saved places, added places) lives in `localStorage` on the
+  visitor's device; a server-side Amplify Data backend for community places
+  and saved maps is the natural next step.
 - Sample places are illustrative demo data with editorial ratings, not live
   listings.
 
